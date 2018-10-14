@@ -1,1 +1,1 @@
-![Project Poster](https://ibb.co/ihbOuU)
+<a href="https://ibb.co/ihbOuU"><img src="https://preview.ibb.co/bteMg9/DPM-Final-Poster2-1.jpg" alt="DPM-Final-Poster2-1" border="0"></a>
